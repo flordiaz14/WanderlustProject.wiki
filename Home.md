@@ -1,6 +1,6 @@
 
 # Wanderlust
-## **Un resumen general de qué consiste el proyecto:**
+## **Un resumen general de qué consiste el proyecto**
 
 Este proyecto consiste en el desarrollo de un sitio web sobre productos booking como hoteles, hostels, glampings y resorts, que contiene las siguientes páginas:
 - home con buscador
@@ -11,18 +11,13 @@ Además, nos ofrece dos tipos de registros:
 - vista _usuario_, con una sección de favoritos para los productos seleccionados, la posibilidad de realizar reservas y cancelar las mismas. 
 - vista _usuario administrador_, que cuenta con las mismas funcionalidades que el usuario común más la posibilidad de crear, modificar o eliminar un producto, en este caso un alojamiento.
 
-## **Objetivo que persigue el grupo al realizar el proyecto:**
+## **Objetivo que persigue el grupo al realizar el proyecto**
 
 * _Objetivo general:_
 	Presentar un sitio web funcional donde todos sus componentes respondan a los requerimientos solicitados, implementando un sistema de trabajo en 4 sprints basado en las Metodologías Ágiles.
 
 * _Objetivo específico:_
 	Aplicar las herramientas aprendidas en las materias cursadas previamente como actividades interrelacionales, fomentando la autosuperación a través de la cooperación, cocreación y el trabajo en equipo, considerando lo indispensable que es trabajar juntos hacia un objetivo donde el logro sea el éxito de todos.
-
-
-## Indice
-
----
 
 
 ## **Equipo**
