@@ -1,5 +1,8 @@
 
 # Wanderlust
+
+![alt text](https://raw.githubusercontent.com/flordiaz14/WanderlustProject/Docs/Docs/images/website/site.png)
+
 ## **Un resumen general de qué consiste el proyecto**
 
 Este proyecto consiste en el desarrollo de un sitio web sobre productos booking como hoteles, hostels, glampings y resorts, que contiene las siguientes páginas:
